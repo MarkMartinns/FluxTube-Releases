@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620" fill="none">
+  <defs>
+    <radialGradient id="sGlow1" cx="15%" cy="50%" r="45%"><stop offset="0%" stop-color="#FF0033" stop-opacity="0.25"/><stop offset="100%" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sGlow2" cx="50%" cy="15%" r="45%"><stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/><stop offset="100%" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sGlow3" cx="86%" cy="60%" r="45%"><stop offset="0%" stop-color="#06B6D4" stop-opacity="0.24"/><stop offset="100%" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+    <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF0033"/><stop offset="55%" stop-color="#FF6B00"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+    <linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6366F1"/><stop offset="55%" stop-color="#A855F7"/><stop offset="100%" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0EA5E9"/><stop offset="55%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#10B981"/></linearGradient>
+    <linearGradient id="t4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EC4899"/><stop offset="50%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="phoneShell" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#27272F"/><stop offset="100%" stop-color="#13131A"/></linearGradient>
+  </defs>
+
+  <rect width="1280" height="620" rx="28" fill="#09090D"/>
+  <rect width="1280" height="620" rx="28" fill="url(#sGlow1)"/>
+  <rect width="1280" height="620" rx="28" fill="url(#sGlow2)"/>
+  <rect width="1280" height="620" rx="28" fill="url(#sGlow3)"/>
+
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif">
+    <text x="640" y="54" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.3">Experiência Visual Dark OLED &amp; Material 3</text>
+    <text x="640" y="82" text-anchor="middle" fill="#A1A1AA" font-size="16">Interface rápida, limpa e 100% personalizada em cada tela do aplicativo</text>
+
+    <!-- PHONE 1: Home Feed -->
+    <g transform="translate(56, 110)">
+      <rect x="0" y="0" width="268" height="472" rx="34" fill="url(#phoneShell)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <rect x="10" y="10" width="248" height="452" rx="26" fill="#0F0F13"/>
+      <rect x="104" y="18" width="60" height="6" rx="3" fill="#27272A"/>
+      <!-- Top bar -->
+      <rect x="24" y="38" width="28" height="20" rx="6" fill="#FF0033"/>
+      <polygon points="35,43 44,48 35,53" fill="#FFFFFF"/>
+      <text x="58" y="54" fill="#FFFFFF" font-size="15" font-weight="800">YouTube</text>
+      <circle cx="234" cy="48" r="11" fill="url(#t2)"/>
+      <text x="234" y="52" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">M</text>
+      <!-- Category chips -->
+      <rect x="24" y="70" width="46" height="22" rx="11" fill="#FFFFFF"/><text x="47" y="85" text-anchor="middle" fill="#0F0F13" font-size="10.5" font-weight="800">Tudo</text>
+      <rect x="76" y="70" width="60" height="22" rx="11" fill="#27272A"/><text x="106" y="85" text-anchor="middle" fill="#E4E4E7" font-size="10.5" font-weight="600">Música</text>
+      <rect x="142" y="70" width="56" height="22" rx="11" fill="#27272A"/><text x="170" y="85" text-anchor="middle" fill="#E4E4E7" font-size="10.5" font-weight="600">Jogos</text>
+      <rect x="204" y="70" width="42" height="22" rx="11" fill="#27272A"/><text x="225" y="85" text-anchor="middle" fill="#E4E4E7" font-size="10.5" font-weight="600">4K</text>
+      <!-- Video card 1 -->
+      <rect x="24" y="106" width="220" height="122" rx="14" fill="url(#t1)"/>
+      <polygon points="124,152 150,167 124,182" fill="#FFFFFF" fill-opacity="0.92"/>
+      <rect x="196" y="204" width="40" height="16" rx="5" fill="#000000" fill-opacity="0.72"/><text x="216" y="216" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">18:42</text>
+      <circle cx="38" cy="246" r="12" fill="url(#t3)"/>
+      <rect x="58" y="236" width="166" height="10" rx="5" fill="#F4F4F5"/>
+      <rect x="58" y="252" width="114" height="8" rx="4" fill="#71717A"/>
+      <!-- Video card 2 -->
+      <rect x="24" y="276" width="220" height="114" rx="14" fill="url(#t3)"/>
+      <rect x="196" y="366" width="40" height="16" rx="5" fill="#000000" fill-opacity="0.72"/><text x="216" y="378" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">12:05</text>
+      <circle cx="38" cy="408" r="12" fill="url(#t4)"/>
+      <rect x="58" y="398" width="150" height="10" rx="5" fill="#F4F4F5"/>
+      <rect x="58" y="414" width="98" height="8" rx="4" fill="#71717A"/>
+      <!-- Label -->
+      <rect x="56" y="434" width="156" height="22" rx="11" fill="#FF0033" fill-opacity="0.22"/>
+      <text x="134" y="449" text-anchor="middle" fill="#FF8FA3" font-size="11" font-weight="800">FEED INICIAL OLED</text>
+    </g>
+
+    <!-- PHONE 2: Player + Real Comments -->
+    <g transform="translate(356, 110)">
+      <rect x="0" y="0" width="268" height="472" rx="34" fill="url(#phoneShell)" stroke="#EC4899" stroke-opacity="0.45" stroke-width="2"/>
+      <rect x="10" y="10" width="248" height="452" rx="26" fill="#0F0F13"/>
+      <rect x="104" y="18" width="60" height="6" rx="3" fill="#27272A"/>
+      <!-- Video Player -->
+      <rect x="10" y="34" width="248" height="142" fill="url(#t2)"/>
+      <circle cx="134" cy="102" r="22" fill="#000000" fill-opacity="0.48"/>
+      <rect x="126" y="93" width="5" height="18" rx="2" fill="#FFFFFF"/>
+      <rect x="137" y="93" width="5" height="18" rx="2" fill="#FFFFFF"/>
+      <!-- Buffer 100% + Red Playhead -->
+      <rect x="10" y="172" width="248" height="4" fill="#FFFFFF" fill-opacity="0.75"/>
+      <rect x="10" y="172" width="108" height="4" fill="#FF0033"/>
+      <circle cx="118" cy="174" r="6" fill="#FF0033"/>
+      <!-- Title & Actions -->
+      <rect x="24" y="192" width="194" height="11" rx="5" fill="#FFFFFF"/>
+      <rect x="24" y="210" width="126" height="8" rx="4" fill="#71717A"/>
+      <!-- Action pills -->
+      <rect x="24" y="232" width="68" height="28" rx="14" fill="#FF0033"/><text x="58" y="250" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">Inscrito ✓</text>
+      <rect x="98" y="232" width="64" height="28" rx="14" fill="#27272A"/><text x="130" y="250" text-anchor="middle" fill="#67E8F9" font-size="11" font-weight="800">👍 42 mil</text>
+      <rect x="168" y="232" width="76" height="28" rx="14" fill="#27272A"/><text x="206" y="250" text-anchor="middle" fill="#E4E4E7" font-size="11" font-weight="700">Salvar WL</text>
+      <!-- Comments Panel -->
+      <rect x="22" y="274" width="224" height="148" rx="16" fill="#181922" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="36" y="298" fill="#FFFFFF" font-size="12.5" font-weight="800">Comentários • Sincronizados</text>
+      <!-- Comment input -->
+      <rect x="34" y="310" width="200" height="30" rx="15" fill="#0F0F13" stroke="#EC4899" stroke-opacity="0.55"/>
+      <text x="48" y="329" fill="#A1A1AA" font-size="10.5">Adicione um comentário...</text>
+      <circle cx="220" cy="325" r="9" fill="#FF0033"/>
+      <polygon points="218,321 224,325 218,329" fill="#FFFFFF"/>
+      <!-- Comment item -->
+      <circle cx="46" cy="364" r="10" fill="url(#t3)"/>
+      <rect x="64" y="356" width="132" height="8" rx="4" fill="#E4E4E7"/>
+      <rect x="64" y="370" width="154" height="7" rx="3.5" fill="#71717A"/>
+      <text x="64" y="394" fill="#F9A8D4" font-size="10" font-weight="700">👍 128   •   Responder</text>
+      <rect x="44" y="434" width="180" height="22" rx="11" fill="#EC4899" fill-opacity="0.22"/>
+      <text x="134" y="449" text-anchor="middle" fill="#F9A8D4" font-size="11" font-weight="800">PLAYER &amp; COMENTÁRIOS</text>
+    </g>
+
+    <!-- PHONE 3: Isolated Profiles -->
+    <g transform="translate(656, 110)">
+      <rect x="0" y="0" width="268" height="472" rx="34" fill="url(#phoneShell)" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="2"/>
+      <rect x="10" y="10" width="248" height="452" rx="26" fill="#0F0F13"/>
+      <rect x="104" y="18" width="60" height="6" rx="3" fill="#27272A"/>
+      <text x="26" y="58" fill="#FFFFFF" font-size="16" font-weight="800">Perfis &amp; Sessões</text>
+      <text x="26" y="76" fill="#A1A1AA" font-size="11">Cada perfil usa sua própria conta</text>
+
+      <!-- Profile 1 -->
+      <rect x="22" y="96" width="224" height="90" rx="18" fill="#1C1426" stroke="#FF0033" stroke-opacity="0.7" stroke-width="1.5"/>
+      <circle cx="56" cy="141" r="21" fill="url(#t1)"/>
+      <text x="56" y="147" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">M</text>
+      <text x="88" y="130" fill="#FFFFFF" font-size="14" font-weight="800">Perfil Principal</text>
+      <text x="88" y="148" fill="#FCA5A5" font-size="11" font-weight="600">conta.principal@gmail.com</text>
+      <rect x="88" y="158" width="96" height="18" rx="9" fill="#FF0033" fill-opacity="0.25"/><text x="136" y="170" text-anchor="middle" fill="#FF8FA3" font-size="9.5" font-weight="800">EM USO • SYNC</text>
+
+      <!-- Profile 2 -->
+      <rect x="22" y="200" width="224" height="90" rx="18" fill="#121B2B" stroke="#06B6D4" stroke-opacity="0.65" stroke-width="1.5"/>
+      <circle cx="56" cy="245" r="21" fill="url(#t3)"/>
+      <text x="56" y="251" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">T</text>
+      <text x="88" y="234" fill="#FFFFFF" font-size="14" font-weight="800">Trabalho / Estudos</text>
+      <text x="88" y="252" fill="#67E8F9" font-size="11" font-weight="600">outra.conta@gmail.com</text>
+      <rect x="88" y="262" width="110" height="18" rx="9" fill="#06B6D4" fill-opacity="0.22"/><text x="143" y="274" text-anchor="middle" fill="#67E8F9" font-size="9.5" font-weight="800">COOKIES ISOLADOS</text>
+
+      <!-- Profile 3 -->
+      <rect x="22" y="304" width="224" height="90" rx="18" fill="#12211C" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.5"/>
+      <circle cx="56" cy="349" r="21" fill="#10B981"/>
+      <text x="56" y="355" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">L</text>
+      <text x="88" y="338" fill="#FFFFFF" font-size="14" font-weight="800">Convidado / Kids</text>
+      <text x="88" y="356" fill="#6EE7B7" font-size="11" font-weight="600">Usando conta local</text>
+      <rect x="88" y="366" width="102" height="18" rx="9" fill="#10B981" fill-opacity="0.22"/><text x="139" y="378" text-anchor="middle" fill="#6EE7B7" font-size="9.5" font-weight="800">SEM CONTA GOOGLE</text>
+
+      <rect x="52" y="434" width="164" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.24"/>
+      <text x="134" y="449" text-anchor="middle" fill="#D8B4FE" font-size="11" font-weight="800">PERFIS ISOLADOS</text>
+    </g>
+
+    <!-- PHONE 4: Music & Equalizer -->
+    <g transform="translate(956, 110)">
+      <rect x="0" y="0" width="268" height="472" rx="34" fill="url(#phoneShell)" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="2"/>
+      <rect x="10" y="10" width="248" height="452" rx="26" fill="#120E1D"/>
+      <rect x="104" y="18" width="60" height="6" rx="3" fill="#27272A"/>
+      <text x="134" y="54" text-anchor="middle" fill="#A1A1AA" font-size="11" font-weight="700" letter-spacing="1.2">TOCANDO AGORA</text>
+      <!-- Album art -->
+      <rect x="34" y="72" width="200" height="190" rx="22" fill="url(#t4)"/>
+      <circle cx="134" cy="167" r="46" fill="#FFFFFF" fill-opacity="0.18"/>
+      <circle cx="134" cy="167" r="14" fill="#FFFFFF" fill-opacity="0.9"/>
+      <!-- Equalizer bars -->
+      <g fill="#FFFFFF" fill-opacity="0.88">
+        <rect x="64" y="230" width="8" height="18" rx="4"/>
+        <rect x="80" y="220" width="8" height="28" rx="4"/>
+        <rect x="96" y="212" width="8" height="36" rx="4"/>
+        <rect x="112" y="224" width="8" height="24" rx="4"/>
+        <rect x="128" y="206" width="8" height="42" rx="4"/>
+        <rect x="144" y="218" width="8" height="30" rx="4"/>
+        <rect x="160" y="210" width="8" height="38" rx="4"/>
+        <rect x="176" y="226" width="8" height="22" rx="4"/>
+        <rect x="192" y="222" width="8" height="26" rx="4"/>
+      </g>
+      <!-- Track info -->
+      <text x="134" y="294" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">YouTube Music</text>
+      <text x="134" y="314" text-anchor="middle" fill="#C4B5FD" font-size="12">Letras sincronizadas • Áudio HD</text>
+      <!-- Progress -->
+      <rect x="34" y="336" width="200" height="6" rx="3" fill="#2E2646"/>
+      <rect x="34" y="336" width="128" height="6" rx="3" fill="url(#t4)"/>
+      <circle cx="162" cy="339" r="7" fill="#FFFFFF"/>
+      <!-- Play button -->
+      <circle cx="134" cy="388" r="24" fill="#FFFFFF"/>
+      <polygon points="128,378 145,388 128,398" fill="#120E1D"/>
+      <rect x="46" y="434" width="176" height="22" rx="11" fill="#06B6D4" fill-opacity="0.22"/>
+      <text x="134" y="449" text-anchor="middle" fill="#67E8F9" font-size="11" font-weight="800">MUSIC &amp; LETRAS AO VIVO</text>
+    </g>
+  </g>
+</svg>

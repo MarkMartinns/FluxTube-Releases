@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 430" width="1280" height="430" fill="none">
+  <defs>
+    <radialGradient id="aGlowL" cx="15%" cy="50%" r="50%"><stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.25"/><stop offset="100%" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aGlowR" cx="88%" cy="50%" r="48%"><stop offset="0%" stop-color="#FF0033" stop-opacity="0.26"/><stop offset="100%" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FF0033"/><stop offset="100%" stop-color="#FF6B35"/></linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#34D399"/></linearGradient>
+  </defs>
+
+  <rect width="1280" height="430" rx="28" fill="#09090D"/>
+  <rect width="1280" height="430" rx="28" fill="url(#aGlowL)"/>
+  <rect width="1280" height="430" rx="28" fill="url(#aGlowR)"/>
+
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif">
+    <text x="48" y="54" fill="#FFFFFF" font-size="26" font-weight="800">Arquitetura de Isolamento de Sessão por Perfil</text>
+    <text x="48" y="80" fill="#A1A1AA" font-size="15">Cada perfil opera em sua própria caixa isolada: zero compartilhamento de cookies, histórico ou conta Google.</text>
+
+    <!-- Row 1: Main Profile -->
+    <rect x="48" y="108" width="330" height="84" rx="18" fill="#1C1217" stroke="url(#p1)" stroke-width="1.6"/>
+    <circle cx="90" cy="150" r="22" fill="url(#p1)"/><text x="90" y="156" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">P1</text>
+    <text x="124" y="142" fill="#FFFFFF" font-size="16" font-weight="800">Perfil Principal</text>
+    <text x="124" y="164" fill="#FCA5A5" font-size="13" font-weight="600">Conta Google A • Logada</text>
+
+    <line x1="378" y1="150" x2="438" y2="150" stroke="url(#p1)" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <rect x="438" y="108" width="420" height="84" rx="18" fill="#14151C" stroke="#FF0033" stroke-opacity="0.45"/>
+    <text x="462" y="138" fill="#FF8FA3" font-size="12" font-weight="800" letter-spacing="1">ARMAZENAMENTO ISOLADO P1</text>
+    <text x="462" y="160" fill="#F4F4F5" font-size="13.5" font-family="Consolas, monospace">google_account_session.xml</text>
+    <text x="462" y="179" fill="#A1A1AA" font-size="13" font-family="Consolas, monospace">app_webview/  •  flow_database</text>
+
+    <!-- Row 2: Secondary Profile -->
+    <rect x="48" y="212" width="330" height="84" rx="18" fill="#101A26" stroke="url(#p2)" stroke-width="1.6"/>
+    <circle cx="90" cy="254" r="22" fill="url(#p2)"/><text x="90" y="260" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">P2</text>
+    <text x="124" y="246" fill="#FFFFFF" font-size="16" font-weight="800">Segundo Perfil</text>
+    <text x="124" y="268" fill="#67E8F9" font-size="13" font-weight="600">Conta Google B • Independente</text>
+
+    <line x1="378" y1="254" x2="438" y2="254" stroke="url(#p2)" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <rect x="438" y="212" width="420" height="84" rx="18" fill="#14151C" stroke="#06B6D4" stroke-opacity="0.45"/>
+    <text x="462" y="242" fill="#67E8F9" font-size="12" font-weight="800" letter-spacing="1">ARMAZENAMENTO ISOLADO P2</text>
+    <text x="462" y="264" fill="#F4F4F5" font-size="13.5" font-family="Consolas, monospace">google_account_session_&lt;id&gt;.xml</text>
+    <text x="462" y="283" fill="#A1A1AA" font-size="13" font-family="Consolas, monospace">app_webview_&lt;id&gt;/  •  profile_library/&lt;id&gt;/</text>
+
+    <!-- Row 3: Local Profile -->
+    <rect x="48" y="316" width="330" height="84" rx="18" fill="#0E201A" stroke="url(#p3)" stroke-width="1.6"/>
+    <circle cx="90" cy="358" r="22" fill="url(#p3)"/><text x="90" y="364" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">P3</text>
+    <text x="124" y="350" fill="#FFFFFF" font-size="16" font-weight="800">Perfil Convidado</text>
+    <text x="124" y="372" fill="#6EE7B7" font-size="13" font-weight="600">Modo Conta Local • Offline Sync</text>
+
+    <line x1="378" y1="358" x2="438" y2="358" stroke="url(#p3)" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <rect x="438" y="316" width="420" height="84" rx="18" fill="#14151C" stroke="#10B981" stroke-opacity="0.45"/>
+    <text x="462" y="346" fill="#6EE7B7" font-size="12" font-weight="800" letter-spacing="1">ARMAZENAMENTO LOCAL P3</text>
+    <text x="462" y="368" fill="#F4F4F5" font-size="13.5" font-family="Consolas, monospace">Sem cookies Google • NeuroEngine local</text>
+    <text x="462" y="387" fill="#A1A1AA" font-size="13" font-family="Consolas, monospace">Excluir perfil apaga 100% dos arquivos</text>
+
+    <!-- Right Hub: YouTube InnerTube API -->
+    <path d="M858 150 L916 150 L916 208 L954 208" stroke="url(#p1)" stroke-width="2.5"/>
+    <path d="M858 254 L954 254" stroke="url(#p2)" stroke-width="2.5"/>
+
+    <rect x="954" y="128" width="278" height="252" rx="22" fill="#171420" stroke="#FF0033" stroke-opacity="0.65" stroke-width="1.8"/>
+    <rect x="984" y="156" width="52" height="36" rx="10" fill="#FF0033"/>
+    <polygon points="1004,166 1020,174 1004,182" fill="#FFFFFF"/>
+    <text x="1048" y="172" fill="#FFFFFF" font-size="17" font-weight="800">YouTube API</text>
+    <text x="1048" y="191" fill="#FCA5A5" font-size="12" font-weight="700">SAPISIDHASH Nativo</text>
+    <text x="984" y="228" fill="#E4E4E7" font-size="13.5" font-weight="600">✓ Inscrições reais</text>
+    <text x="984" y="254" fill="#E4E4E7" font-size="13.5" font-weight="600">✓ Curtidas &amp; Dislikes</text>
+    <text x="984" y="280" fill="#E4E4E7" font-size="13.5" font-weight="600">✓ Comentários &amp; Respostas</text>
+    <text x="984" y="306" fill="#E4E4E7" font-size="13.5" font-weight="600">✓ Assistir Mais Tarde (WL)</text>
+    <text x="984" y="332" fill="#E4E4E7" font-size="13.5" font-weight="600">✓ Histórico &amp; Progresso</text>
+    <text x="984" y="362" fill="#A1A1AA" font-size="11.5">Troca de perfil reinicia o processo</text>
+  </g>
+</svg>

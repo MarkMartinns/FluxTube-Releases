@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" fill="none">
+  <defs>
+    <radialGradient id="mesh1" cx="12%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#FF0033" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mesh2" cx="88%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mesh3" cx="50%" cy="92%" r="52%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF0033"/><stop offset="100%" stop-color="#FF6B35"/></linearGradient>
+    <linearGradient id="cPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EC4899"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
+    <linearGradient id="cPurple" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#C026D3"/></linearGradient>
+    <linearGradient id="cCyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="cAmber" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#EF4444"/></linearGradient>
+    <linearGradient id="cGreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181922" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#101118" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" rx="28" fill="#09090D"/>
+  <rect width="1280" height="760" rx="28" fill="url(#mesh1)"/>
+  <rect width="1280" height="760" rx="28" fill="url(#mesh2)"/>
+  <rect width="1280" height="760" rx="28" fill="url(#mesh3)"/>
+
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif">
+    <!-- Header -->
+    <rect x="48" y="38" width="218" height="32" rx="16" fill="#FF0033" fill-opacity="0.18" stroke="#FF0033" stroke-opacity="0.55"/>
+    <text x="157" y="59" text-anchor="middle" fill="#FF6B81" font-size="13" font-weight="800" letter-spacing="1.2">PAINEL DE SUPERPODERES</text>
+    <text x="48" y="114" fill="#FFFFFF" font-size="36" font-weight="800" letter-spacing="-0.5">Tudo que faz este YouTube único</text>
+    <text x="48" y="144" fill="#A1A1AA" font-size="17">Construído em Kotlin + Jetpack Compose + Material 3 com foco em fluidez, controle e privacidade.</text>
+
+    <!-- Row 1, Card 1 -->
+    <rect x="48" y="176" width="380" height="260" rx="24" fill="url(#cardGlass)" stroke="url(#cRed)" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="76" y="204" width="56" height="56" rx="16" fill="url(#cRed)"/>
+    <polygon points="97,220 119,232 97,244" fill="#FFFFFF"/>
+    <rect x="282" y="216" width="118" height="28" rx="14" fill="#FF0033" fill-opacity="0.22"/>
+    <text x="341" y="235" text-anchor="middle" fill="#FF8FA3" font-size="12" font-weight="800">4K • 60FPS • PIP</text>
+    <text x="76" y="294" fill="#FFFFFF" font-size="22" font-weight="800">Player Nível Cinema</text>
+    <text x="76" y="324" fill="#D4D4D8" font-size="14.5">Media3/ExoPlayer com 4K HDR, Picture-in-Picture</text>
+    <text x="76" y="346" fill="#D4D4D8" font-size="14.5">fluido no Android 14+, reprodução em 2º plano,</text>
+    <text x="76" y="368" fill="#D4D4D8" font-size="14.5">gestos de brilho/volume, capítulos e downloads.</text>
+    <rect x="76" y="392" width="96" height="24" rx="12" fill="#27272A"/><text x="124" y="408" text-anchor="middle" fill="#FCA5A5" font-size="12" font-weight="700">AV1 / VP9</text>
+    <rect x="182" y="392" width="108" height="24" rx="12" fill="#27272A"/><text x="236" y="408" text-anchor="middle" fill="#FDBA74" font-size="12" font-weight="700">2º Plano Ativo</text>
+
+    <!-- Row 1, Card 2 -->
+    <rect x="450" y="176" width="380" height="260" rx="24" fill="url(#cardGlass)" stroke="url(#cPink)" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="478" y="204" width="56" height="56" rx="16" fill="url(#cPink)"/>
+    <path d="M494 236 L500 236 L500 225 L494 225 Z M503 225 L509 218 C510 217 512 218 512 220 L511 225 L517 225 C519 225 520 227 519 229 L517 235 C516 237 515 238 513 238 L503 238 Z" fill="#FFFFFF"/>
+    <rect x="668" y="216" width="134" height="28" rx="14" fill="#EC4899" fill-opacity="0.22"/>
+    <text x="735" y="235" text-anchor="middle" fill="#F9A8D4" font-size="12" font-weight="800">TEMPO REAL</text>
+    <text x="478" y="294" fill="#FFFFFF" font-size="22" font-weight="800">Conta Google Completa</text>
+    <text x="478" y="324" fill="#D4D4D8" font-size="14.5">Sincronize inscrições, curtidas, descurtidas,</text>
+    <text x="478" y="346" fill="#D4D4D8" font-size="14.5">Assistir Mais Tarde e histórico — além de</text>
+    <text x="478" y="368" fill="#D4D4D8" font-size="14.5">comentar, responder e curtir comentários.</text>
+    <rect x="478" y="392" width="106" height="24" rx="12" fill="#27272A"/><text x="531" y="408" text-anchor="middle" fill="#F9A8D4" font-size="12" font-weight="700">Conta Google</text>
+    <rect x="594" y="392" width="118" height="24" rx="12" fill="#27272A"/><text x="653" y="408" text-anchor="middle" fill="#FDA4AF" font-size="12" font-weight="700">InnerTube API</text>
+
+    <!-- Row 1, Card 3 -->
+    <rect x="852" y="176" width="380" height="260" rx="24" fill="url(#cardGlass)" stroke="url(#cPurple)" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="880" y="204" width="56" height="56" rx="16" fill="url(#cPurple)"/>
+    <circle cx="908" cy="225" r="8" fill="#FFFFFF"/>
+    <path d="M895 245 C895 237 921 237 921 245" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <rect x="1072" y="216" width="132" height="28" rx="14" fill="#8B5CF6" fill-opacity="0.22"/>
+    <text x="1138" y="235" text-anchor="middle" fill="#D8B4FE" font-size="12" font-weight="800">ZERO VÍNCULO</text>
+    <text x="880" y="294" fill="#FFFFFF" font-size="22" font-weight="800">Perfis 100% Isolados</text>
+    <text x="880" y="324" fill="#D4D4D8" font-size="14.5">Cada perfil guarda sua própria sessão Google,</text>
+    <text x="880" y="346" fill="#D4D4D8" font-size="14.5">cookies de WebView e biblioteca local.</text>
+    <text x="880" y="368" fill="#D4D4D8" font-size="14.5">Ideal para separar contas da casa ou trabalho.</text>
+    <rect x="880" y="392" width="118" height="24" rx="12" fill="#27272A"/><text x="939" y="408" text-anchor="middle" fill="#D8B4FE" font-size="12" font-weight="700">WebView Próprio</text>
+    <rect x="1008" y="392" width="110" height="24" rx="12" fill="#27272A"/><text x="1063" y="408" text-anchor="middle" fill="#E879F9" font-size="12" font-weight="700">Modo Local</text>
+
+    <!-- Row 2, Card 4 -->
+    <rect x="48" y="460" width="380" height="260" rx="24" fill="url(#cardGlass)" stroke="url(#cCyan)" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="76" y="488" width="56" height="56" rx="16" fill="url(#cCyan)"/>
+    <polygon points="109,498 92,519 103,519 99,534 117,513 106,513" fill="#FFFFFF"/>
+    <rect x="278" y="500" width="122" height="28" rx="14" fill="#06B6D4" fill-opacity="0.22"/>
+    <text x="339" y="519" text-anchor="middle" fill="#67E8F9" font-size="12" font-weight="800">4X PARALELO</text>
+    <text x="76" y="578" fill="#FFFFFF" font-size="22" font-weight="800">Buffer Turbo &amp; Disco</text>
+    <text x="76" y="608" fill="#D4D4D8" font-size="14.5">largeHeap + 64–96 MB (até 256 MB) de RAM,</text>
+    <text x="76" y="630" fill="#D4D4D8" font-size="14.5">4 workers HTTP/2 Range em paralelo e cache</text>
+    <text x="76" y="652" fill="#D4D4D8" font-size="14.5">de 2 GB pré-carregando o vídeo inteiro.</text>
+    <rect x="76" y="676" width="106" height="24" rx="12" fill="#27272A"/><text x="129" y="692" text-anchor="middle" fill="#67E8F9" font-size="12" font-weight="700">Cache 2 GB</text>
+    <rect x="192" y="676" width="118" height="24" rx="12" fill="#27272A"/><text x="251" y="692" text-anchor="middle" fill="#93C5FD" font-size="12" font-weight="700">24 Conexões</text>
+
+    <!-- Row 2, Card 5 -->
+    <rect x="450" y="460" width="380" height="260" rx="24" fill="url(#cardGlass)" stroke="url(#cAmber)" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="478" y="488" width="56" height="56" rx="16" fill="url(#cAmber)"/>
+    <circle cx="501" cy="525" r="6" fill="#FFFFFF"/>
+    <circle cx="517" cy="521" r="6" fill="#FFFFFF"/>
+    <path d="M507 525 L507 504 L523 500 L523 521" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="668" y="500" width="134" height="28" rx="14" fill="#F59E0B" fill-opacity="0.22"/>
+    <text x="735" y="519" text-anchor="middle" fill="#FCD34D" font-size="12" font-weight="800">MUSIC HUB</text>
+    <text x="478" y="578" fill="#FFFFFF" font-size="22" font-weight="800">YouTube Music Integrado</text>
+    <text x="478" y="608" fill="#D4D4D8" font-size="14.5">Player musical dedicado com letras sincronizadas,</text>
+    <text x="478" y="630" fill="#D4D4D8" font-size="14.5">equalizador, fila inteligente, mini-player</text>
+    <text x="478" y="652" fill="#D4D4D8" font-size="14.5">persistente e pré-carregamento da faixa inteira.</text>
+    <rect x="478" y="676" width="128" height="24" rx="12" fill="#27272A"/><text x="542" y="692" text-anchor="middle" fill="#FCD34D" font-size="12" font-weight="700">Letras ao Vivo</text>
+    <rect x="616" y="676" width="104" height="24" rx="12" fill="#27272A"/><text x="668" y="692" text-anchor="middle" fill="#FDBA74" font-size="12" font-weight="700">Equalizador</text>
+
+    <!-- Row 2, Card 6 -->
+    <rect x="852" y="460" width="380" height="260" rx="24" fill="url(#cardGlass)" stroke="url(#cGreen)" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="880" y="488" width="56" height="56" rx="16" fill="url(#cGreen)"/>
+    <path d="M908 500 L922 506 L922 518 C922 527 915 533 908 536 C901 533 894 527 894 518 L894 506 Z" stroke="#FFFFFF" stroke-width="2.8" fill="none"/>
+    <path d="M902 517 L906 521 L915 512" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1064" y="500" width="140" height="28" rx="14" fill="#10B981" fill-opacity="0.22"/>
+    <text x="1134" y="519" text-anchor="middle" fill="#6EE7B7" font-size="12" font-weight="800">EXTRAS ATIVOS</text>
+    <text x="880" y="578" fill="#FFFFFF" font-size="22" font-weight="800">Proteção &amp; Produtividade</text>
+    <text x="880" y="608" fill="#D4D4D8" font-size="14.5">SponsorBlock pula propagandas internas,</text>
+    <text x="880" y="630" fill="#D4D4D8" font-size="14.5">DeArrow remove clickbait, RYD devolve os</text>
+    <text x="880" y="652" fill="#D4D4D8" font-size="14.5">dislikes e 33+ idiomas padronizados.</text>
+    <rect x="880" y="676" width="114" height="24" rx="12" fill="#27272A"/><text x="937" y="692" text-anchor="middle" fill="#6EE7B7" font-size="12" font-weight="700">SponsorBlock</text>
+    <rect x="1004" y="676" width="118" height="24" rx="12" fill="#27272A"/><text x="1063" y="692" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">DeArrow • RYD</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 176" width="1280" height="176" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E0B14"/>
+      <stop offset="50%" stop-color="#141122"/>
+      <stop offset="100%" stop-color="#0C1B24"/>
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF0033"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="1272" height="168" rx="24" fill="url(#fBg)" stroke="url(#fBorder)" stroke-width="2" stroke-opacity="0.75"/>
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" text-anchor="middle">
+    <rect x="598" y="24" width="84" height="34" rx="11" fill="#FF0033"/>
+    <polygon points="632,33 652,41 632,49" fill="#FFFFFF"/>
+    <text x="640" y="92" fill="#FFFFFF" font-size="24" font-weight="800">YouTube — Edição Personalizada por Mark (@MarkMartinns)</text>
+    <text x="640" y="122" fill="#D4D4D8" font-size="15">FluxTube — YouTube para Android, Tablet e Android TV • Mantido por @MarkMartinns • Licença GPL-3.0</text>
+    <text x="640" y="148" fill="#A1A1AA" font-size="13">Sem anúncios • Conta Google Real • Perfis Isolados • Buffer Turbo 4x</text>
+  </g>
+</svg>
