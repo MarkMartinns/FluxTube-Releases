@@ -8,26 +8,33 @@
   </h1>
 
   <p>
+    <a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9%20Portugu%C3%AAs-Principal-FF0033?style=for-the-badge" alt="Português" /></a>
+    &nbsp;
+    <a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8%20English-Version-18181B?style=for-the-badge" alt="English Version" /></a>
+  </p>
+
+  <p>
     <b>O nosso YouTube &amp; YouTube Music (<code>FluxTube</code>) para Android, Tablet e Android TV / Projetor — sem anúncios, com Dublagem Nativa do YouTube (Auto-Dubbing), Resumo por IA com timestamps, Modo Sem Shorts + Filtros/PIN por perfil, Atualizador GitHub, conta Google real e Buffer Turbo 4x.</b>
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v3.2.8--beta-10B981?style=for-the-badge&logo=rocket&logoColor=white" alt="Versão v3.2.8-beta" />
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v3.3.0%20Oficial-10B981?style=for-the-badge&logo=rocket&logoColor=white" alt="Versão v3.3.0 Oficial" />
     <img src="https://img.shields.io/badge/Android-8.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-8B5CF6?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin & Jetpack Compose" />
     <img src="https://img.shields.io/badge/Player-Media3%20%2F%20ExoPlayer-0EA5E9?style=for-the-badge&logo=googleplay&logoColor=white" alt="Media3 ExoPlayer" />
     <img src="https://img.shields.io/badge/Multi--Tela-Celular%20%E2%80%A2%20Tab%20%E2%80%A2%20TV-EC4899?style=for-the-badge&logo=tvtime&logoColor=white" alt="Multi-Tela" />
     <img src="https://img.shields.io/badge/Editor-%40MarkMartinns-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Editor MarkMartinns" />
+    <img src="https://img.shields.io/badge/Licen%C3%A7a-GPL--3.0-18181B?style=for-the-badge&logo=gnu&logoColor=white" alt="Licença GPL-3.0" />
   </p>
 
   <br />
 
   <p>
-    <a href="https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.2.8-beta/YouTube-v3.2.8-beta-arm64-v8a.apk"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20APK-v3.2.8--beta%20(64--bit)-FF0033?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK v3.2.8-beta 64-bit" height="42" /></a>
+    <a href="https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.3.0/YouTube-v3.3.0-arm64-v8a.apk"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20APK-v3.3.0%20Oficial%20(64--bit)-FF0033?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK v3.3.0 Oficial 64-bit" height="42" /></a>
     &nbsp;
-    <a href="https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.2.8-beta/YouTube-v3.2.8-beta-universal.apk"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20APK-v3.2.8--beta%20Universal-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK v3.2.8-beta Universal" height="42" /></a>
+    <a href="https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.3.0/YouTube-v3.3.0-universal.apk"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20APK-v3.3.0%20Universal-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK v3.3.0 Universal" height="42" /></a>
     &nbsp;
-    <a href="https://github.com/MarkMartinns/FluxTube-Releases/releases/tag/v3.2.8-beta"><img src="https://img.shields.io/badge/Release%20Atual-v3.2.8--beta-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Ver Release v3.2.8-beta" height="42" /></a>
+    <a href="https://github.com/MarkMartinns/FluxTube-Releases/releases/tag/v3.3.0"><img src="https://img.shields.io/badge/Release%20Oficial-v3.3.0-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Ver Release v3.3.0" height="42" /></a>
   </p>
 
   <br />
@@ -44,7 +51,7 @@
     <a href="#dublagem-nativa"><img src="https://img.shields.io/badge/Dublagem%20YouTube-18181B?style=flat-square&logo=youtube&logoColor=10B981" alt="Dublagem YouTube" /></a>
     <a href="#perfis-e-conta"><img src="https://img.shields.io/badge/Perfis%20%26%20Conta-18181B?style=flat-square&logo=google&logoColor=8B5CF6" alt="Perfis e Conta" /></a>
     <a href="#buffer-turbo"><img src="https://img.shields.io/badge/Buffer%20Turbo-18181B?style=flat-square&logo=speedtest&logoColor=06B6D4" alt="Buffer Turbo" /></a>
-    <a href="#creditos"><img src="https://img.shields.io/badge/Editor-18181B?style=flat-square&logo=heart&logoColor=FF0033" alt="Editor" /></a>
+    <a href="#creditos"><img src="https://img.shields.io/badge/Cr%C3%A9ditos-18181B?style=flat-square&logo=heart&logoColor=FF0033" alt="Créditos" /></a>
   </p>
 </div>
 
@@ -194,29 +201,47 @@ Projetado para dispositivos modernos com **2 GB+ de RAM**, atacando os quatro ma
 <p align="center"><img src="docs/assets/divider-neon.svg" width="100%" alt="" /></p>
 
 <a id="download"></a>
+<a id="compilacao"></a>
 ## ⬇️ Download & Instalação
 
 ### 📱 Baixar o APK Direto pelo GitHub
 
 | Versão | Celulares & Tablets 64-bit (`arm64-v8a`) | Universal — TV, Projetor ou Qualquer Aparelho | Notas |
 | :--- | :---: | :---: | :---: |
-| **`v3.2.8-beta`** ![Beta](https://img.shields.io/badge/BETA-F59E0B?style=flat-square) *(Fluidez, Login com Conta do Celular & Assinatura Oficial)* | [![Baixar arm64](https://img.shields.io/badge/Baixar%20APK-arm64--v8a-FF0033?style=for-the-badge&logo=android&logoColor=white)](https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.2.8-beta/YouTube-v3.2.8-beta-arm64-v8a.apk) | [![Baixar Universal](https://img.shields.io/badge/Baixar%20APK-Universal-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.2.8-beta/YouTube-v3.2.8-beta-universal.apk) | [Ver Release](https://github.com/MarkMartinns/FluxTube-Releases/releases/tag/v3.2.8-beta) |
+| **`v3.3.0`** ![Oficial](https://img.shields.io/badge/OFICIAL-10B981?style=flat-square) *(Correções de Bugs, Fluidez & Assinatura Oficial)* | [![Baixar arm64](https://img.shields.io/badge/Baixar%20APK-arm64--v8a-FF0033?style=for-the-badge&logo=android&logoColor=white)](https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.3.0/YouTube-v3.3.0-arm64-v8a.apk) | [![Baixar Universal](https://img.shields.io/badge/Baixar%20APK-Universal-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/MarkMartinns/FluxTube-Releases/releases/download/v3.3.0/YouTube-v3.3.0-universal.apk) | [Ver Release](https://github.com/MarkMartinns/FluxTube-Releases/releases/tag/v3.3.0) |
 
 1. Baixe o APK acima diretamente no celular, tablet ou Android TV / Projetor.
 2. Toque no arquivo `.apk` baixado e confirme a instalação *(habilite "Instalar apps desconhecidos" se o Android solicitar)*.
 3. Ao atualizar para uma versão mais nova, basta instalar por cima normalmente — **todos os seus perfis, contas Google, dados e configurações são preservados automaticamente**.
-4. As atualizações oficiais dentro do próprio aplicativo também verificam e baixam diretamente deste repositório público.
+
+---
+
+### 💻 Compilar a partir do código-fonte
+
+**Requisitos:** Android Studio (JBR / JDK 17–21) e Android SDK (`compileSdk 37`, `minSdk 26` / Android 8.0+).
+
+```powershell
+$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"
+$env:PATH = "$env:JAVA_HOME\bin;$env:PATH"
+
+.\gradlew.bat :app:assembleFossNightly --no-daemon
+```
+
+> [!NOTE]
+> Os APKs compilados são gerados em `app/build/outputs/apk/foss/nightly/`.
 
 <p align="center"><img src="docs/assets/divider-neon.svg" width="100%" alt="" /></p>
 
 <a id="creditos"></a>
-## 👤 Editor
+## 👤 Editor & Licença
 
 - **FluxTube — Desenvolvimento, recursos e manutenção:** **Mark ([@MarkMartinns](https://github.com/MarkMartinns))**
-- **Repositório oficial de distribuição:** `MarkMartinns/FluxTube-Releases`
+- **Licença:** **GNU General Public License v3.0 (GPL-3.0)** — consulte o arquivo [License](License).
 
 <br />
 
 <div align="center">
   <img src="docs/assets/footer-banner.svg" alt="FluxTube — YouTube por Mark (@MarkMartinns)" width="100%" />
+  <br /><br />
+  <sub>Créditos open-source: projeto baseado originalmente em <a href="https://github.com/Flow-Tube/Flow">Flow</a> (A-EDev) e tecnologias da comunidade (Media3/ExoPlayer, Jetpack Compose, NewPipeExtractor, SponsorBlock, DeArrow e Return YouTube Dislike).</sub>
 </div>
